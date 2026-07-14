@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVerse</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="shortcut icon" href="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTEwL3JtNTM1LWJvb2stMDIucG5n.png" type="image/x-icon">
+
+    <style>
+        body{
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+</head>
+<body class="bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-8">
+
+        <div class="flex justify-between items-center h-20">
+
+            <h1 class="text-3xl font-bold text-indigo-600">
+                BookVerse
+            </h1>
+
+            <ul class="hidden md:flex space-x-10 font-medium">
+                <li><a href="#" class="hover:text-indigo-600">Home</a></li>
+                <li><a href="#books" class="hover:text-indigo-600">Books</a></li>
+                <li><a href="#categories" class="hover:text-indigo-600">Categories</a></li>
+                <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+                <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+            </ul>
+
+            <div class="flex gap-6 text-xl">
+                <i class="fa-solid fa-magnifying-glass cursor-pointer hover:text-indigo-600"></i>
+                <i class="fa-solid fa-cart-shopping cursor-pointer hover:text-indigo-600"></i>
+                <i class="fa-solid fa-user cursor-pointer hover:text-indigo-600"></i>
+            </div>
+
+        </div>
+
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="py-20 bg-gradient-to-r from-indigo-100 to-purple-100">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<span class="bg-indigo-600 text-white px-4 py-2 rounded-full">
+Best Online Book Store
+</span>
+
+<h1 class="text-6xl font-bold mt-8 leading-tight">
+Discover Your Next
+<span class="text-indigo-600">
+Favorite Book
+</span>
+</h1>
+
+<p class="mt-8 text-gray-600 text-lg leading-8">
+Explore thousands of bestselling books from famous authors.
+Find novels, biographies, programming books, self-help guides,
+and much more—all in one place.
+</p>
+
+<div class="mt-10 flex gap-5">
+
+<button class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-lg">
+Browse Books
+</button>
+
+<button class="border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-600 hover:text-white px-8 py-4 rounded-lg">
+Learn More
+</button>
+
+</div>
+
+</div>
+
+<div>
+
+<img
+src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=700"
+class="rounded-2xl shadow-xl">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURED BOOKS ================= -->
+
+
+
+<section id="books" class="py-20">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<h2 class="text-4xl font-bold text-center">
+Featured Books
+</h2>
+
+<p class="text-center text-gray-500 mt-3">
+Discover our handpicked collection.
+</p>
+
+<div class="grid md:grid-cols-4 gap-8 mt-16">
+
+<!-- Card -->
+
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-2 duration-300">
+
+<img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500">
+
+<div class="p-5">
+
+<h3 class="font-bold text-xl">
+Atomic Habits
+</h3>
+
+<p class="text-gray-500">
+James Clear
+</p>
+
+<p class="text-yellow-500 mt-2">
+★★★★★
+</p>
+
+<p class="text-indigo-600 font-bold text-xl mt-2">
+₹499
+</p>
+
+<button class="w-full mt-5 bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-2 duration-300">
+
+<img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=500">
+
+<div class="p-5">
+
+<h3 class="font-bold text-xl">
+The Alchemist
+</h3>
+
+<p class="text-gray-500">
+Paulo Coelho
+</p>
+
+<p class="text-yellow-500 mt-2">
+★★★★★
+</p>
+
+<p class="text-indigo-600 font-bold text-xl mt-2">
+₹399
+</p>
+
+<button class="w-full mt-5 bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-2 duration-300">
+
+<img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=500">
+
+<div class="p-5">
+
+<h3 class="font-bold text-xl">
+Deep Work
+</h3>
+
+<p class="text-gray-500">
+Cal Newport
+</p>
+
+<p class="text-yellow-500 mt-2">
+★★★★★
+</p>
+
+<p class="text-indigo-600 font-bold text-xl mt-2">
+₹599
+</p>
+
+<button class="w-full mt-5 bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:-translate-y-2 duration-300">
+
+<img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500">
+
+<div class="p-5">
+
+<h3 class="font-bold text-xl">
+Think Like a Monk
+</h3>
+
+<p class="text-gray-500">
+Jay Shetty
+</p>
+
+<p class="text-yellow-500 mt-2">
+★★★★★
+</p>
+
+<p class="text-indigo-600 font-bold text-xl mt-2">
+₹549
+</p>
+
+<button class="w-full mt-5 bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section id="categories" class="bg-white py-20">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<h2 class="text-4xl font-bold text-center">
+Browse Categories
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8 mt-16">
+
+<div class="bg-indigo-50 rounded-xl p-8 text-center hover:bg-indigo-600 hover:text-white duration-300">
+<i class="fa-solid fa-book-open text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Fiction</h3>
+<p class="mt-2">250 Books</p>
+</div>
+
+<div class="bg-indigo-50 rounded-xl p-8 text-center hover:bg-indigo-600 hover:text-white duration-300">
+<i class="fa-solid fa-laptop-code text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Programming</h3>
+<p class="mt-2">180 Books</p>
+</div>
+
+<div class="bg-indigo-50 rounded-xl p-8 text-center hover:bg-indigo-600 hover:text-white duration-300">
+<i class="fa-solid fa-brain text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Self Help</h3>
+<p class="mt-2">120 Books</p>
+</div>
+
+<div class="bg-indigo-50 rounded-xl p-8 text-center hover:bg-indigo-600 hover:text-white duration-300">
+<i class="fa-solid fa-flask text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Science</h3>
+<p class="mt-2">95 Books</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section id="about" class="py-20">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<h2 class="text-4xl font-bold text-center">
+Why Choose BookVerse?
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8 mt-16">
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<i class="fa-solid fa-truck-fast text-indigo-600 text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Fast Delivery</h3>
+<p class="text-gray-500 mt-3">
+Get books delivered quickly to your doorstep.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<i class="fa-solid fa-book text-indigo-600 text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Huge Collection</h3>
+<p class="text-gray-500 mt-3">
+Thousands of books across every genre.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<i class="fa-solid fa-credit-card text-indigo-600 text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Secure Payment</h3>
+<p class="text-gray-500 mt-3">
+100% safe and encrypted transactions.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+<i class="fa-solid fa-award text-indigo-600 text-5xl"></i>
+<h3 class="text-2xl font-bold mt-5">Best Quality</h3>
+<p class="text-gray-500 mt-3">
+Original books from trusted publishers.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact" class="bg-gray-900 text-gray-300 py-12">
+
+<div class="max-w-7xl mx-auto px-8">
+
+<div class="grid md:grid-cols-4 gap-10">
+
+<div>
+<h2 class="text-3xl font-bold text-white">📚 BookVerse</h2>
+<p class="mt-4">
+Your one-stop destination for books that inspire, educate, and entertain.
+</p>
+</div>
+
+<div>
+<h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+<ul class="space-y-2">
+<li><a href="#" class="hover:text-white">Home</a></li>
+<li><a href="#" class="hover:text-white">Books</a></li>
+<li><a href="#" class="hover:text-white">Categories</a></li>
+<li><a href="#" class="hover:text-white">Contact</a></li>
+</ul>
+</div>
+
+<div>
+<h3 class="text-xl font-semibold text-white mb-4">Support</h3>
+<ul class="space-y-2">
+<li><a href="#" class="hover:text-white">FAQs</a></li>
+<li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+<li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+</ul>
+</div>
+
+<div>
+<h3 class="text-xl font-semibold text-white mb-4">Follow Us</h3>
+
+<div class="flex gap-5 text-2xl">
+<i class="fab fa-facebook hover:text-white cursor-pointer"></i>
+<i class="fab fa-instagram hover:text-white cursor-pointer"></i>
+<i class="fab fa-x-twitter hover:text-white cursor-pointer"></i>
+<i class="fab fa-linkedin hover:text-white cursor-pointer"></i>
+</div>
+
+</div>
+
+</div>
+
+<hr class="my-8 border-gray-700">
+
+<p class="text-center">
+© 2026 BookVerse. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
